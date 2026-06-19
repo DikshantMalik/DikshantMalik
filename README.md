@@ -1,6 +1,6 @@
 # 👋 About Me
 
-I’m Dikshant Malik, a Senior Cloud Architect & Engineer specializing in Azure, Identity & Access Management, and Endpoint Security. I design and secure scalable cloud environments and enjoy meeting and connecting with new people.
+I’m Dikshant Malik, a Cloud Architect & Engineer specializing in Azure, Identity & Access Management, and Endpoint Security. I design and secure scalable cloud environments and enjoy meeting and connecting with new people.
 
 For most of my career, I have been a Technology Consultant working with SMB & Enterprise clients, helping them leverage cloud technology, especially the Microsoft tech stack. I am passionate about learning new and exciting technologies that help me serve my customers better while satisfying my curiosity.
 
