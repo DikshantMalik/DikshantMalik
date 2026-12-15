@@ -1,22 +1,31 @@
-# 👋 About Me
+# Dikshant Malik
 
-I’m Dikshant Malik, a Cloud Architect & Engineer specializing in Azure, Identity & Access Management, and Endpoint Security. I design and secure scalable cloud environments and enjoy meeting and connecting with new people.
+**Cloud Security Architect | Microsoft Entra ID | Azure**
 
-For most of my career, I have been a Technology Consultant working with SMB & Enterprise clients, helping them leverage cloud technology, especially the Microsoft tech stack. I am passionate about learning new and exciting technologies that help me serve my customers better while satisfying my curiosity.
+I design and secure Microsoft cloud and hybrid environments: identity first, then the platform and the controls around it. I have spent 13+ years working with enterprise and public-sector organizations on Entra ID and Active Directory, privileged access, PKI and Azure landing zones built as code.
 
-## 🔹 What I Do
-- Azure – Infrastructure, security, governance, and automation
-- Identity & Access – Entra ID, EMS license enablement, troubleshooting complex issues
-- Intune & Endpoint Security – Device management, compliance, zero-trust policies
-- Infrastructure as Code (IaC) – Terraform, Bicep, DevOps automation
+## What I work on
 
-## 📂 What You’ll Find Here
-- Articles from the field about cloud, security, and automation
-- Bicep & Terraform templates for Azure automation
-- Security best practices & identity protection scripts
-- Intune & endpoint management configurations
+- **Identity and access:** Microsoft Entra ID, Conditional Access, PIM, multi-tenant organizations, Active Directory, ADCS/PKI
+- **Privileged access:** PAM with BeyondTrust and Delinea Secret Server, break-glass design, phishing-resistant MFA
+- **Azure security:** Defender for Cloud, Microsoft Sentinel, Defender XDR, Azure Firewall, NSGs, Application Gateway, ExpressRoute
+- **Platform as code:** Terraform landing zones, Azure Policy, custom RBAC, GitHub Actions pipelines
 
-## 📬 Connect
+## Featured work
 
-- [💼 LinkedIn](https://linkedin.com/in/dikshantmalik)  
-- [📂 GitHub](https://github.com/DikshantMalik)  
+| Repository | What it is |
+|---|---|
+| [azure-tenant-baseline](https://github.com/DikshantMalik/azure-tenant-baseline) | Organization-agnostic Azure tenant baseline in Terraform: management groups, policy, custom roles, Entra groups and CI/CD, versioned and consumed per tenant |
+| [Identity-Access-Management](https://github.com/DikshantMalik/Identity-Access-Management) | Field notes on Entra ID: Conditional Access for Zero Trust, break-glass accounts, AiTM attacks and passkeys |
+| [Azure](https://github.com/DikshantMalik/Azure) | Azure tools and articles, including KQL Query Builder, a single-file app that turns plain-English questions into Log Analytics KQL |
+
+## Certifications
+
+- Microsoft Certified: Cybersecurity Architect Expert (SC-100)
+- Microsoft Certified: Azure Security Engineer Associate (AZ-500)
+- Microsoft Certified: Azure Solutions Architect Expert
+- AWS Certified Solutions Architect – Associate
+
+## Connect
+
+- [LinkedIn](https://linkedin.com/in/dikshantmalik)
