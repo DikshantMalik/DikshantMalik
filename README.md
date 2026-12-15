@@ -16,8 +16,8 @@ I design and secure Microsoft cloud and hybrid environments: identity first, the
 | Repository | What it is |
 |---|---|
 | [azure-tenant-baseline](https://github.com/DikshantMalik/azure-tenant-baseline) | Organization-agnostic Azure tenant baseline in Terraform: management groups, policy, custom roles, Entra groups and CI/CD, versioned and consumed per tenant |
-| [Identity-Access-Management](https://github.com/DikshantMalik/Identity-Access-Management) | Field notes on Entra ID: Conditional Access for Zero Trust, break-glass accounts, AiTM attacks and passkeys |
-| [Azure](https://github.com/DikshantMalik/Azure) | Azure tools and articles, including KQL Query Builder, a single-file app that turns plain-English questions into Log Analytics KQL |
+| [identity-access-management](https://github.com/DikshantMalik/identity-access-management) | Field notes on Entra ID: Conditional Access for Zero Trust, break-glass accounts, AiTM attacks and passkeys |
+| [azure](https://github.com/DikshantMalik/azure) | Azure tools and articles, including KQL Query Builder, a single-file app that turns plain-English questions into Log Analytics KQL |
 
 ## Certifications
 
